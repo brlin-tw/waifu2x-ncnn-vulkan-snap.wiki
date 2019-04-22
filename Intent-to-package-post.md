@@ -1,5 +1,5 @@
 ## Maintenance
-* [ ] [Link to ITP post]()
+* [x] [Link to ITP post](https://github.com/nihui/waifu2x-ncnn-vulkan/issues/12)
 
 ## Intent to package: Snaps are universal Linux packages
 Dear maintainer(s), 
